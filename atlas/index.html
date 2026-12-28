@@ -4,8 +4,21 @@
 <style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;line-height:1.5;color:#222}</style></head>
 <body>
 <h1>Atlas</h1>
-<p>Atlas is a personal work-tracking tool used by Matt Graham, an independent software contractor. It reads the project tracker spreadsheets he has been given access to in Google Sheets, so that his own task list stays in step with them.</p>
-<p>It is not offered to the public and has no other users.</p>
+<p>Atlas is a personal task-tracking tool written and used by Matt Graham, an independent software contractor. It runs on his own computer, for his own work, and has no other users. It is not sold or offered to the public.</p>
+
+<h2>What it does</h2>
+<p>Matt's clients keep lists of bugs and feature requests in Google Sheets spreadsheets that are shared with him. Atlas reads the rows assigned to him so that his own task list stays in step with those spreadsheets: a new row assigned to him becomes a task, and a row marked fixed or closed marks the task done. It then shows him what is open and what changed.</p>
+
+<h2>How it uses Google APIs</h2>
+<ul>
+<li>It uses the Google Sheets API with the read-only scope <code>spreadsheets.readonly</code>, signed in as Matt, to read the spreadsheets he has been given access to.</li>
+<li>It never creates, changes, deletes or shares any Google data, and it uses no other Google API.</li>
+<li>The data is used only to keep Matt's own task list up to date, as described in the <a href="privacy.html">privacy policy</a>.</li>
+</ul>
+
+<h2>What it does not do</h2>
+<p>Atlas does not generate, edit or process images, video or audio of any kind. It does not create, distribute or facilitate sexual or intimate imagery, including AI-generated non-consensual intimate imagery (NCII), and it does not use Google APIs or Google user data for any such purpose. It does not use Google user data to train AI models, for advertising, or for any purpose other than the one above.</p>
+
 <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
 </body>
 </html>
